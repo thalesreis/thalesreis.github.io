@@ -3,6 +3,8 @@ layout: base.njk
 title: About
 description: About Thales Reis.
 permalink: /about/
+lang: en
+translation: /pt-br/sobre/
 ---
 
 # About

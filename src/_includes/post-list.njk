@@ -1,0 +1,19 @@
+{%- set ui = i18n[lang] -%}
+<p class="lede">{{ ui.lede }}</p>
+
+{% set notes = collections.posts | byLang(lang) %}
+{% if notes.length %}
+<ol class="post-list">
+  {% for post in notes | reverse %}
+  <li>
+    <time datetime="{{ post.date | htmlDate }}">{{ post.date | readableDate(ui.dateLocale) }}</time>
+    <a href="{{ post.url }}">{{ post.data.title }}</a>
+    {% if post.data.description %}
+    <p>{{ post.data.description }}</p>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ol>
+{% else %}
+<p class="empty">{{ ui.empty }}</p>
+{% endif %}

@@ -6,7 +6,7 @@ Posts are Markdown files. [Eleventy](https://www.11ty.dev/) builds them into a s
 
 ## Add a post
 
-Create a file in `src/posts` whose name starts with the date:
+English posts stay directly in `src/posts`. Create a file whose name starts with the date:
 
 ```text
 src/posts/2026-11-06-my-new-post.md
@@ -25,6 +25,28 @@ The post goes here.
 Commit the file and push `main`. The site updates after the Actions workflow finishes.
 
 `draft: true` in that header shows the post in the local preview and leaves it out of the published build.
+
+## Add a post in Portuguese
+
+Portuguese notes live at `/pt-br/`. Create a file in `src/posts/pt-br` whose name starts with the date:
+
+```text
+src/posts/pt-br/2026-11-06-minha-nota.md
+```
+
+```markdown
+---
+title: Minha nota
+description: Uma frase para a página em português.
+date: 2026-11-06
+---
+
+A nota vai aqui.
+```
+
+`draft: true` works the same way. The Portuguese feed is `/pt-br/feed.xml`.
+
+To pair a Portuguese post with an English one, set `translation` in both files to the other post's path, including the trailing slash. The language link in the header then opens that post. Pages without `translation` link to the other language's home.
 
 ## Preview locally
 

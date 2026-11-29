@@ -2,6 +2,7 @@
 title: "Anergy, outputs and outcomes — where teams really get stuck"
 description: "Anergy isn’t forever. It fades when teams stop chasing outputs and start aligning on outcomes."
 date: 2025-10-07
+translation: /pt-br/anergia-outputs-e-outcomes/
 ---
 
 I recently finished [*The Five Dysfunctions of a Team*](https://www.amazon.com/Five-Dysfunctions-Team-Leadership-Fable/dp/0787960756) by Patrick Lencioni while was also trying to digest the dense first chapters of [*Systemantics*](https://www.amazon.com/Systemantics-Systems-Work-Especially-They/dp/0812906748) by John Gall. To my restless mind, it was impossible not to see the connections between them. Ideas and scenarios seemed to jump off the page, forming another set of self-diagnoses about *why, so often, things just don’t work as we would like to*.

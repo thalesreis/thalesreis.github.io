@@ -3,7 +3,7 @@ layout: base.njk
 ---
 <article class="post">
   <header>
-    <time datetime="{{ page.date | htmlDate }}">{{ page.date | readableDate }}</time>
+    <time datetime="{{ page.date | htmlDate }}">{{ page.date | readableDate(i18n[lang].dateLocale) }}</time>
     <h1>{{ title }}</h1>
   </header>
   <div class="prose">

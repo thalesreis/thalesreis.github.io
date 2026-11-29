@@ -61,9 +61,10 @@ body {
 .site-header,
 .site-footer {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
-  gap: 1rem;
+  gap: 0.5rem 1rem;
   font-family: var(--sans);
   font-size: 0.92rem;
 }

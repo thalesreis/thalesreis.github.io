@@ -1,0 +1,38 @@
+---json
+{
+  "permalink": "/pt-br/feed.xml",
+  "eleventyExcludeFromCollections": true,
+  "metadata": {
+    "title": "Thales Reis",
+    "description": "Notas de Thales Reis.",
+    "language": "pt-BR",
+    "base": "https://thalesreis.github.io/",
+    "home": "https://thalesreis.github.io/pt-br/",
+    "author": {
+      "name": "Thales Reis"
+    }
+  }
+}
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ metadata.language }}">
+  <title>{{ metadata.title }}</title>
+  <subtitle>{{ metadata.description }}</subtitle>
+  <link href="{{ permalink | htmlBaseUrl(metadata.base) }}" rel="self"/>
+  <link href="{{ metadata.home | addPathPrefixToFullUrl }}"/>
+  <updated>{{ collections.posts | byLang("pt-BR") | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
+  <id>{{ metadata.home | addPathPrefixToFullUrl }}</id>
+  <author>
+    <name>{{ metadata.author.name }}</name>
+  </author>
+  {%- for post in collections.posts | byLang("pt-BR") | reverse %}
+  {%- set absolutePostUrl %}{{ post.url | htmlBaseUrl(metadata.base) }}{% endset %}
+  <entry>
+    <title>{{ post.data.title }}</title>
+    <link href="{{ absolutePostUrl }}"/>
+    <updated>{{ post.date | dateToRfc3339 }}</updated>
+    <id>{{ absolutePostUrl }}</id>
+    <content type="html">{{ post.content | renderTransforms(post.data.page, metadata.base) }}</content>
+  </entry>
+  {%- endfor %}
+</feed>

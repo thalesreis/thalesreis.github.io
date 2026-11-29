@@ -10,13 +10,17 @@ export default function (eleventyConfig) {
     }
   });
 
-  eleventyConfig.addFilter("readableDate", (date) =>
-    new Intl.DateTimeFormat("en", {
+  eleventyConfig.addFilter("readableDate", (date, locale = "en") =>
+    new Intl.DateTimeFormat(locale, {
       day: "numeric",
       month: "long",
       year: "numeric",
       timeZone: "UTC",
     }).format(date)
+  );
+
+  eleventyConfig.addFilter("byLang", (posts, lang) =>
+    (posts || []).filter((post) => post.data.lang === lang)
   );
 
   eleventyConfig.addFilter("htmlDate", (date) => date.toISOString().slice(0, 10));

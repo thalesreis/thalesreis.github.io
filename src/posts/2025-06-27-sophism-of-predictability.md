@@ -2,6 +2,7 @@
 title: "Sophism of predictability — Is software estimation an illusion?"
 description: "What if our trust in estimations is nothing more than a well-packaged illusion — a sophism?"
 date: 2025-06-27
+translation: /pt-br/sofisma-da-previsibilidade/
 ---
 
 In **software development**, calendar predictability is a powerful weapon. Deadlines are drawn like battle plans, and estimations are treated like epic **prophecies**.
